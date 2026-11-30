@@ -20,3 +20,7 @@ __pycache__/
 
 # Temporary files
 *.log
+src/cpu/hybrid
+src/cpu/openmp
+src/cpu/sequential
+src/cpu/simd
