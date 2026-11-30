@@ -1,0 +1,12 @@
+{
+    "seed": 42,
+    "training_samples": 50000,
+    "validation_samples": 10000,
+    "mean": 0.28627580404281616,
+    "std": 0.3531853258609772,
+    "image_size": [
+        28,
+        28
+    ],
+    "num_classes": 10
+}
