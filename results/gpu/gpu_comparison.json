@@ -1,0 +1,97 @@
+[
+    {
+        "implementation": "Original",
+        "gpu": "NVIDIA Tesla T4",
+        "samples": 10000,
+        "batch_size": 1024,
+        "median_time": 1.430657324,
+        "throughput": 6989.794014433047,
+        "latency_ms": 0.1430657324,
+        "accuracy": 89.39,
+        "runs": [
+            2.169679552,
+            1.452349798,
+            1.395963016,
+            1.419442796,
+            1.461409507,
+            1.415475839,
+            1.430657324
+        ]
+    },
+    {
+        "implementation": "Optimized V1",
+        "gpu": "NVIDIA Tesla T4",
+        "samples": 10000,
+        "batch_size": 1024,
+        "median_time": 1.363347045,
+        "throughput": 7334.889554845516,
+        "latency_ms": 0.1363347045,
+        "accuracy": 89.39,
+        "runs": [
+            1.363347045,
+            1.384176873,
+            1.330151353,
+            1.357468425,
+            1.408134281,
+            1.356990384,
+            2.180440681
+        ]
+    },
+    {
+        "implementation": "Optimized V2",
+        "gpu": "NVIDIA Tesla T4",
+        "samples": 10000,
+        "batch_size": 1024,
+        "median_time": 1.39963103,
+        "throughput": 7144.740139120808,
+        "latency_ms": 0.139963103,
+        "accuracy": 89.39,
+        "runs": [
+            1.39963103,
+            1.371167699,
+            1.982307485,
+            2.022073244,
+            1.354011485,
+            1.637422863,
+            1.330294054
+        ]
+    },
+    {
+        "implementation": "Optimized V3",
+        "gpu": "NVIDIA Tesla T4",
+        "samples": 10000,
+        "batch_size": 1024,
+        "median_time": 1.598243571,
+        "throughput": 6256.868590901405,
+        "latency_ms": 0.1598243571,
+        "accuracy": 89.39,
+        "runs": [
+            1.598243571,
+            1.847385625,
+            1.534870236,
+            1.905984412,
+            2.093543603,
+            1.568378206,
+            1.589845609
+        ]
+    },
+    {
+        "implementation": "Optimized V4 FP16",
+        "gpu": "NVIDIA Tesla T4",
+        "samples": 10000,
+        "batch_size": 1024,
+        "median_time": 1.534781106,
+        "throughput": 6515.587115912802,
+        "latency_ms": 0.15347811060000002,
+        "accuracy": 89.39,
+        "runs": [
+            1.991007179,
+            1.534781106,
+            1.519042423,
+            1.55639977,
+            1.494939003,
+            1.550531214,
+            1.498223546
+        ]
+    }
+]

@@ -1,0 +1,7 @@
+{
+    "model": "footwear",
+    "epochs": 10,
+    "training_accuracy": 0.9747333333333333,
+    "validation_accuracy": 0.9573333333333334,
+    "parameters": 108931
+}

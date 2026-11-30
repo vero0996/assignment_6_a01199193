@@ -1,0 +1,10 @@
+device,implementation,time_seconds,throughput_images_sec,accuracy,speedup,methodology
+CPU,Sequential,0.900493,11105.032956,89.39,1.0,Native C++ inference
+CPU,OpenMP,0.215864,46325.500879,89.39,4.1715756216877296,Native C++ inference
+CPU,SIMD (AVX2),0.168662,59290.245835,89.39,5.339039024795152,Native C++ inference
+CPU,Hybrid,0.055946,178743.625712,89.39,16.095753047581596,Native C++ inference
+GPU,Original,1.430657324,6989.794014433047,89.39,,"PyTorch CUDA end-to-end, including transfers"
+GPU,Optimized V1,1.363347045,7334.889554845516,89.39,,"PyTorch CUDA end-to-end, including transfers"
+GPU,Optimized V2,1.39963103,7144.740139120808,89.39,,"PyTorch CUDA end-to-end, including transfers"
+GPU,Optimized V3,1.598243571,6256.868590901405,89.39,,"PyTorch CUDA end-to-end, including transfers"
+GPU,Optimized V4 FP16,1.534781106,6515.587115912802,89.39,,"PyTorch CUDA end-to-end, including transfers"

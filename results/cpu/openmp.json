@@ -1,0 +1,36 @@
+{
+  "implementation": "OpenMP C++",
+  "samples": 10000,
+  "thread_results": {
+    "1": {
+      "accuracy": 89.390000,
+      "median_time_seconds": 0.993164,
+      "throughput_images_per_second": 10068.829268,
+      "average_image_latency_ms": 0.099316
+    },
+    "2": {
+      "accuracy": 89.390000,
+      "median_time_seconds": 0.498780,
+      "throughput_images_per_second": 20048.908189,
+      "average_image_latency_ms": 0.049878
+    },
+    "4": {
+      "accuracy": 89.390000,
+      "median_time_seconds": 0.404946,
+      "throughput_images_per_second": 24694.680221,
+      "average_image_latency_ms": 0.040495
+    },
+    "8": {
+      "accuracy": 89.390000,
+      "median_time_seconds": 0.279032,
+      "throughput_images_per_second": 35838.216443,
+      "average_image_latency_ms": 0.027903
+    },
+    "12": {
+      "accuracy": 89.390000,
+      "median_time_seconds": 0.215864,
+      "throughput_images_per_second": 46325.500879,
+      "average_image_latency_ms": 0.021586
+    }
+  }
+}

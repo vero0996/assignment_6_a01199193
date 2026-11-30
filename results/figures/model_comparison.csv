@@ -1,0 +1,4 @@
+model,validation_accuracy,training_accuracy,training_time,parameters
+Flat,89.39,92.03,48.56945328100119,235146
+CNN,92.89,95.736,206.2586341189999,421642
+Hierarchical,89.31,,,

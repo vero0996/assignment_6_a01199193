@@ -1,0 +1,7 @@
+{
+    "model": "lower_body",
+    "epochs": 10,
+    "training_accuracy": 0.9908,
+    "validation_accuracy": 0.981,
+    "parameters": 108866
+}

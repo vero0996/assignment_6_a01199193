@@ -1,0 +1,40 @@
+{
+  "implementation": "Hybrid OpenMP + AVX2",
+  "results": [
+    {
+      "threads": 1,
+      "accuracy": 89.390000,
+      "median_time": 0.160813,
+      "throughput": 62184.180152,
+      "latency_ms": 0.016081
+    },
+    {
+      "threads": 2,
+      "accuracy": 89.390000,
+      "median_time": 0.084655,
+      "throughput": 118126.852576,
+      "latency_ms": 0.008465
+    },
+    {
+      "threads": 4,
+      "accuracy": 89.390000,
+      "median_time": 0.107695,
+      "throughput": 92854.888738,
+      "latency_ms": 0.010769
+    },
+    {
+      "threads": 8,
+      "accuracy": 89.390000,
+      "median_time": 0.072218,
+      "throughput": 138469.077570,
+      "latency_ms": 0.007222
+    },
+    {
+      "threads": 12,
+      "accuracy": 89.390000,
+      "median_time": 0.055946,
+      "throughput": 178743.625712,
+      "latency_ms": 0.005595
+    }
+  ]
+}

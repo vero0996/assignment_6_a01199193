@@ -1,0 +1,72 @@
+{
+    "flat": {
+        "parameters": 235146,
+        "batch_results": {
+            "1": {
+                "accuracy": 0.8939,
+                "total_inference_time": 1.179939915171417,
+                "average_batch_latency_ms": 0.1179939915171417,
+                "average_image_latency_ms": 0.1179939915171417,
+                "throughput_images_per_second": 8475.007813043803
+            },
+            "32": {
+                "accuracy": 0.8939,
+                "total_inference_time": 0.09742721395741682,
+                "average_batch_latency_ms": 0.3112690541770506,
+                "average_image_latency_ms": 0.009742721395741682,
+                "throughput_images_per_second": 102640.72627973092
+            },
+            "128": {
+                "accuracy": 0.8939,
+                "total_inference_time": 0.04206205800437601,
+                "average_batch_latency_ms": 0.5324311139794432,
+                "average_image_latency_ms": 0.004206205800437601,
+                "throughput_images_per_second": 237743.95439613605
+            },
+            "256": {
+                "accuracy": 0.8939,
+                "total_inference_time": 0.029717880985117517,
+                "average_batch_latency_ms": 0.7429470246279379,
+                "average_image_latency_ms": 0.0029717880985117517,
+                "throughput_images_per_second": 336497.7470973762
+            }
+        }
+    },
+    "cnn": {
+        "parameters": 421642,
+        "batch_results": {
+            "1": {
+                "accuracy": 0.9289,
+                "total_inference_time": 2.871112213084416,
+                "average_batch_latency_ms": 0.28711122130844163,
+                "average_image_latency_ms": 0.28711122130844163,
+                "throughput_images_per_second": 3482.970799409149
+            },
+            "32": {
+                "accuracy": 0.9289,
+                "total_inference_time": 0.8957088499846577,
+                "average_batch_latency_ms": 2.861689616564402,
+                "average_image_latency_ms": 0.08957088499846577,
+                "throughput_images_per_second": 11164.342074069365
+            },
+            "128": {
+                "accuracy": 0.9289,
+                "total_inference_time": 0.9123028299945872,
+                "average_batch_latency_ms": 11.548137088539079,
+                "average_image_latency_ms": 0.09123028299945872,
+                "throughput_images_per_second": 10961.272585397253
+            },
+            "256": {
+                "accuracy": 0.9289,
+                "total_inference_time": 0.9492044119979255,
+                "average_batch_latency_ms": 23.730110299948137,
+                "average_image_latency_ms": 0.09492044119979255,
+                "throughput_images_per_second": 10535.13855772286
+            }
+        }
+    },
+    "system": {
+        "device": "cpu",
+        "peak_process_memory_mb": 460.60546875
+    }
+}

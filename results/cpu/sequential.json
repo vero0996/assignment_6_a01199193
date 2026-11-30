@@ -1,0 +1,8 @@
+{
+  "implementation": "Sequential C++",
+  "samples": 10000,
+  "accuracy": 89.390000,
+  "median_time_seconds": 0.900493,
+  "throughput_images_per_second": 11105.032956,
+  "average_image_latency_ms": 0.090049
+}

@@ -1,0 +1,30 @@
+{
+    "flat": {
+        "1": {
+            "median_time_seconds": 0.45723836199977086,
+            "throughput_images_per_second": 21870.430897932863
+        },
+        "2": {
+            "median_time_seconds": 0.450564206999843,
+            "throughput_images_per_second": 22194.39503769434
+        },
+        "4": {
+            "median_time_seconds": 0.477373425001133,
+            "throughput_images_per_second": 20947.96123176791
+        }
+    },
+    "cnn": {
+        "1": {
+            "median_time_seconds": 3.3888938409982075,
+            "throughput_images_per_second": 2950.8153601691088
+        },
+        "2": {
+            "median_time_seconds": 2.1334058140018897,
+            "throughput_images_per_second": 4687.3407461292045
+        },
+        "4": {
+            "median_time_seconds": 2.0945489770019776,
+            "throughput_images_per_second": 4774.297526483936
+        }
+    }
+}

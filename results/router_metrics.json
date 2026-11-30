@@ -1,0 +1,7 @@
+{
+    "model": "router",
+    "epochs": 10,
+    "training_accuracy": 0.98426,
+    "validation_accuracy": 0.9733,
+    "parameters": 108996
+}

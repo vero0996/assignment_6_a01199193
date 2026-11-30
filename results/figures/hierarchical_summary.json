@@ -1,0 +1,6 @@
+{
+    "router_accuracy": 97.33000000000001,
+    "final_accuracy": 89.31,
+    "oracle_accuracy": 91.33,
+    "macro_f1": 0.8930197507231403
+}
